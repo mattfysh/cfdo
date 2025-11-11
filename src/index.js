@@ -11,3 +11,7 @@ console.log(stub)
 const res = await stub.fetch('http://any')
 console.log(res)
 console.log(await res.text())
+
+const res2 = await stub.greet()
+console.log(res2)
+console.log(await res2.text())

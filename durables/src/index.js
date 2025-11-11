@@ -4,6 +4,10 @@ export class TestDO extends DurableObject {
   fetch() {
     return new Response("Hello, from DO!")
   }
+
+  async greet() {
+    return 'hello'
+  }
 }
 
 export default {
