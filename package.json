@@ -1,0 +1,16 @@
+{
+  "name": "cfdo",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "wrangler": "^4.46.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
